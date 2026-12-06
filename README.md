@@ -1,3 +1,9 @@
 # 2022-COVID-19-Deaths-Comparison-
 ## Editor's Question
 How did reported COVID-19 deaths compare across Sudan, Egypt, Kenya, and South Africa during 2022, and what should readers consider when interpreting these comparisons?
+## Dataset
+The dataset was obtained from [Our World in Data (OWID)](https://ourworldindata.org/covid-deaths).
+It covers four countries: Sudan, Egypt, Kenya, and South Africa, from January to December 2022.
+## Chosen Measure 
+Daily new confirmed COVID-19 deaths per million people (7-day rolling average).
+This measure was selected because it accounts for differences in population size and uses a 7-day rolling average to reduce daily fluctuations and make trends easier to compare across countries
