@@ -23,3 +23,10 @@ This measure was selected because it accounts for differences in population size
 - Sudan and South Africa showed noticeable peaks in their 7-day rolling averages during 2022.
 
   ![Daily Trends Chart](Daily%20Trends.png)
+  
+## Limitations
+
+- The dataset includes reported confirmed COVID-19 deaths, which may not represent the actual number of deaths.
+- Differences in death registration and reporting systems across countries may affect the comparability of the results.
+- Reporting delays and the aggregation of deaths from multiple days may affect the observed trends and peaks. The available data do not confirm the causes of specific peaks.
+- The dataset contains many zero values, which may reflect days with no reported deaths or delays in reporting. These values may affect the interpretation of trends and averages.
