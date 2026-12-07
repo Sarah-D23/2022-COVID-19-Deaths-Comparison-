@@ -18,7 +18,6 @@ This measure was selected because it accounts for differences in population size
 ## Key Findings
 - South Africa recorded the highest annual average of reported daily COVID-19 deaths per million people (0.52), while Kenya recorded the lowest (0.02).
   
-  ![Annual Comparison Chart](Annual%20Comparison.png)
-
+  
 - Sudan and South Africa showed noticeable peaks in their 7-day rolling averages during 2022.
   
