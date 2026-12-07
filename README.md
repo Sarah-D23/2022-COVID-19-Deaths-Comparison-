@@ -39,3 +39,7 @@ This measure was selected because it accounts for differences in population size
 - Differences in death registration and reporting systems across countries may affect the comparability of the results.
 - Reporting delays and the aggregation of deaths from multiple days may affect the observed trends and peaks. The available data do not confirm the causes of specific peaks.
 - The dataset contains many zero values, which may reflect days with no reported deaths or delays in reporting. These values may affect the interpretation of trends and averages.
+
+## Recommendation
+
+Future comparisons should include more information about each country's healthcare system, actual mortality levels, and death registration and reporting practices. This would help provide a fairer and more accurate comparison of the impact of COVID-19 across countries.
