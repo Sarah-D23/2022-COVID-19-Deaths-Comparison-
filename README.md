@@ -12,6 +12,15 @@ It covers four countries: Sudan, Egypt, Kenya, and South Africa, from January to
 | Code | Country code |
 | Day | Date of the record |
 | Daily new confirmed COVID-19 deaths per million people (7-day rolling average) | Numeric values |
+## Data Cleaning
+
+The dataset was checked for missing values, blank cells, missing dates, and duplicate rows.
+
+- No missing values or blank cells were found in the selected measure.
+- No missing dates were identified.
+- No duplicate rows were found.
+- Zero values were retained because they are valid recorded values and were not treated as missing data.
+- No data corrections or deletions were required.
 ## Chosen Measure 
 Daily new confirmed COVID-19 deaths per million people (7-day rolling average).
 This measure was selected because it accounts for differences in population size and uses a 7-day rolling average to reduce daily fluctuations and make trends easier to compare across countries
